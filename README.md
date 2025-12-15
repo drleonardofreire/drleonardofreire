@@ -1,7 +1,7 @@
 
 <!--https://github.com/drleovasconcelos/drleovasconcelos/assets/111660177/be4fb370-ea64-43ab-82ba-da3e55926ffe-->
 <h1 align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=olá!+👋;+me+chamo+Leonardo!;" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=olá!+👋;+me+chamo+Leonardo Freire!;" />
 </h1>
 
 <!-- <h1>👋 &nbsp;Hey, I'm Felipe Rocha, a passionate Full Stack Engineer!</h1> -->
