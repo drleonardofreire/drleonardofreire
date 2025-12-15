@@ -17,11 +17,9 @@
 </div>
 </p>
 
-<h2> 👨🏻‍💻 &nbsp;About Me </h2>
+<h2> 👨🏻‍💻 &nbsp;Sobre mim </h2>
 
 ## Programador Full Stack e Apaixonado por Tecnologia!
-
-### 👨‍💻 Sobre Mim
 
 **Doutor em Biotecnologia** pela UFC, em **transição de carreira** para a área de Tecnologia, com formação em andamento em **Ciência da Computação** e certificação como **Desenvolvedor Full Stack**.
 
@@ -69,8 +67,7 @@ Busco oportunidades para aplicar minha experiência multidisciplinar em projetos
   <img align="center" alt="Rafa-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
   <img align="center" alt="Rafa-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
 </div>
-  
-  ##
+
 
  <!--dev.to-->
 
@@ -81,9 +78,9 @@ Busco oportunidades para aplicar minha experiência multidisciplinar em projetos
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/YourUser/drleovasconcelos/output/github-contribution-grid-snake.svg">
 </picture> -->
 
-<h1 align="center">
+<!-- <h1 align="center">
 <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=obrigado+pela+atenção!;" />
-</h1>
+</h1> -->
 
 
 <!--
@@ -93,8 +90,9 @@ Here are some ideas to get you started:
 
 - 🔭 Atualmente estou trabalhando em cargo de Gestão no Centro Universitário Estácio do Ceará, no entanto sigo encantado com os conhecimentos que venho adquirindo na área da tecnologia.
 - 🌱 Desta forma, atualmente estou estudando e me aprofundando em Análise de Dados e fazendo o curso de Full Stack. 
--->
+
 ## Hi there 👋
+-->
 
 <!--
 **drleonardofreire/drleonardofreire** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
