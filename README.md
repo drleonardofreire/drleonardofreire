@@ -11,10 +11,9 @@
   <a href="#" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
   <a href="https://www.instagram.com/dr.leovasconcelos" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
  	<a href="#" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" target="_blank"></a>
- <a href="https://discord.com/channels/@leonardofreire_" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
+  <a href="https://discord.com/channels/@leonardofreire_" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
   <a href = "lfreire1985@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
   <a href="https://www.linkedin.com/in/leonardofv" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  
 </div>
 </p>
 
@@ -22,15 +21,37 @@
 
 ## Programador Full Stack e Apaixonado por Tecnologia!
 
-Atualmente atuo em uma posição de gestão em um Centro Universitário, mas minha verdadeira paixão é a tecnologia. Ao longo dos anos, venho me dedicando a aprender e explorar cada vez mais este universo fascinante.
+### 👨‍💻 Sobre Mim
 
-🌱 Aprendizado Contínuo: Estou continuamente me aperfeiçoando em Análise de Dados e Desenvolvimento Full Stack, o que me permite transformar dados em insights valiosos e construir soluções tecnológicas robustas e eficientes.
+**Doutor em Biotecnologia** pela UFC, em **transição de carreira** para a área de Tecnologia, com formação em andamento em **Ciência da Computação** e certificação como **Desenvolvedor Full Stack**.
 
-🚀 Transição de Carreira: Minha trajetória combina habilidades em liderança e gestão com uma sólida formação em tecnologia, resultando em uma perspectiva única para resolver problemas complexos e liderar equipes em ambientes dinâmicos.
+**🎓 Formação Acadêmica**
+- Doutorado em Biotecnologia – Universidade Federal do Ceará (UFC)
+- Graduação em Ciência da Computação (6º semestre) – Estácio/Ce
+- Curso de Programador Full Stack – Infinity School (2024)
 
-🔍 Projetos e Colaborações: Aqui no GitHub, você encontrará uma coleção dos meus projetos mais recentes, onde aplico meu conhecimento em programação, análise de dados e desenvolvimento web. Cada projeto é uma oportunidade para crescer e contribuir com soluções inovadoras.
+**👨‍🏫 Experiência Atual**
+- Monitor/Tutor do MBA em Data Science e Analytics – USP/Esalq
+- Coordenador e Professor dos cursos de Fisioterapia e Ciências da Computação
 
-💡 Objetivo: Estou em busca de novas oportunidades para aplicar e expandir meu conhecimento técnico, especialmente em áreas que envolvem análise de dados, desenvolvimento web e liderança de projetos.
+**🚀 Transição de Carreira**
+Estou migrando da área de Fisioterapia para a área de Tecnologia, trazendo uma sólida experiência em:
+- Gestão em ambientes de alta complexidade
+- Resolução de problemas e tomada de decisão
+- Liderança e trabalho em equipe
+- Visão sistêmica e analítica
+
+**💻 Habilidades Técnicas**
+- **Linguagens:** Python (Pandas, TKinter), C++, Java, JavaScript
+- **Front-end:** HTML, CSS
+- **Back-end & APIs:** Flask, FastAPI
+- **Banco de Dados:** MySQL/SQL
+- **Ferramentas:** Git, GitHub, Power BI
+- **IOT:** Arduino+Python
+- **Estudos em andamento:** Engenharia de Software, Análise de Requisitos, Testes de Software, Análise Estatística, Ciência de Dados
+
+**🎯 Objetivo**
+Busco oportunidades para aplicar minha experiência multidisciplinar em projetos de desenvolvimento de software, análise de dados e soluções tecnológicas inovadoras.
 
 <!--icondev.dev-->
 
@@ -54,13 +75,11 @@ Atualmente atuo em uma posição de gestão em um Centro Universitário, mas min
  <!--dev.to-->
 
 
-<picture>
+<!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YourUser/drleovasconcelos/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YourUser/drleovasconcelos/output/github-contribution-grid-snake.svg">
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/YourUser/drleovasconcelos/output/github-contribution-grid-snake.svg">
-</picture>
-
-### GitHub Activity
+</picture> -->
 
 <h1 align="center">
 <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=obrigado+pela+atenção!;" />
