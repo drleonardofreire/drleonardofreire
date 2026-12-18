@@ -21,8 +21,7 @@ análise de dados e Inteligência Artificial.
 
 ## 👨‍💻 Sobre mim
 
-Sou Doutor em Biotecnologia, com formação em Ciência da
-Computação e interesse no desenvolvimento de soluções
+Possuo formação em Ciência da Computação e interesse no desenvolvimento de soluções
 tecnológicas baseadas em Inteligência Artificial.
 
 Minha trajetória profissional combina pesquisa científica,
