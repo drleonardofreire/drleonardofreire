@@ -1,110 +1,147 @@
+<div align="center">
 
-<!--https://github.com/drleovasconcelos/drleovasconcelos/assets/111660177/be4fb370-ea64-43ab-82ba-da3e55926ffe-->
-<h1 align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=olá!+👋;+me+chamo+Leonardo+Freire!;" />
-</h1>
+# 👋 Olá, eu sou Leonardo Freire!
 
-<!-- <h1>👋 &nbsp;Hey, I'm Felipe Rocha, a passionate Full Stack Engineer!</h1> -->
+### 🤖 AI Developer | 🐍 Python | 💻 Software Engineering | 📊 Data Science
 
-<div>
-  <p align="center">
-  <a href="#" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-  <a href="https://www.instagram.com/dr.leovasconcelos" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
- 	<a href="#" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" target="_blank"></a>
-  <a href="https://discord.com/channels/@leonardofreire_" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
-  <a href = "lfreire1985@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/leonardofv" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-</div>
-</p>
+Desenvolvendo soluções inteligentes por meio da programação,
+análise de dados e Inteligência Artificial.
 
-<h2> 👨🏻‍💻 &nbsp;Sobre mim </h2>
+📍 Fortaleza, Ceará, Brasil
 
-## Programador Full Stack e Apaixonado por Tecnologia!
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardofv)
 
-**Doutor em Biotecnologia** pela UFC, em **transição de carreira** para a área de Tecnologia, com formação em andamento em **Ciência da Computação** e certificação como **Desenvolvedor Full Stack**.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/drleonardofreire)
 
-**🎓 Formação Acadêmica**
-- Doutorado em Biotecnologia – Universidade Federal do Ceará (UFC)
-- Graduação em Ciência da Computação (6º semestre) – Estácio/Ce
-- Curso de Programador Full Stack – Infinity School (2024)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lfreire1985@gmail.com)
 
-**👨‍🏫 Experiência Atual**
-- Monitor/Tutor do MBA em Data Science e Analytics – USP/Esalq
-- Coordenador e Professor dos cursos de Fisioterapia e Ciências da Computação
-
-**🚀 Transição de Carreira**
-Estou migrando da área de Fisioterapia para a área de Tecnologia, trazendo uma sólida experiência em:
-- Gestão em ambientes de alta complexidade
-- Resolução de problemas e tomada de decisão
-- Liderança e trabalho em equipe
-- Visão sistêmica e analítica
-
-**💻 Habilidades Técnicas**
-- **Linguagens:** Python (Pandas, TKinter), C++, Java, JavaScript
-- **Front-end:** HTML, CSS
-- **Back-end & APIs:** Flask, FastAPI
-- **Banco de Dados:** MySQL/SQL
-- **Ferramentas:** Git, GitHub, Power BI
-- **IOT:** Arduino+Python
-- **Estudos em andamento:** Engenharia de Software, Análise de Requisitos, Testes de Software, Análise Estatística, Ciência de Dados
-
-**🎯 Objetivo**
-Busco oportunidades para aplicar minha experiência multidisciplinar em projetos de desenvolvimento de software, análise de dados e soluções tecnológicas inovadoras.
-
-<!--icondev.dev-->
-
-<div style="text-align: center">
-  <img height="150cm" src="https://github-readme-stats.vercel.app/api?username=drleovasconcelos&theme=vue-dark&show_icons=true&hide_border=false&count_private=true"/>
-  <img height="150cm" src="https://github-readme-stats.vercel.app/api/top-langs/?username=drleovasconcelos&theme=vue-dark&show_icons=true&hide_border=false&layout=compact"/>
 </div>
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Rafa-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Rafa-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Rafa-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Rafa-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Rafa-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
+---
+
+## 👨‍💻 Sobre mim
+
+Sou Doutor em Biotecnologia, com formação em Ciência da
+Computação e interesse no desenvolvimento de soluções
+tecnológicas baseadas em Inteligência Artificial.
+
+Minha trajetória profissional combina pesquisa científica,
+educação, gestão acadêmica e desenvolvimento de software.
+
+Atualmente:
+
+- 🎓 Tutor Técnico no MBA em Data Science e Analytics da USP/Esalq
+- 👨‍🏫 Coordenador acadêmico de cursos de Tecnologia
+- 🤖 Estudando Inteligência Artificial e Machine Learning
+- 🐍 Desenvolvendo projetos com Python e APIs REST
+- 📊 Explorando aplicações de Ciência de Dados
+
+Meu objetivo é desenvolver soluções que integrem
+Engenharia de Software, Inteligência Artificial
+e análise de dados.
+
+---
+
+## 🚀 Tecnologias e Ferramentas
+
+### 💻 Linguagens
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### ⚙️ Backend e Desenvolvimento
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+### 📊 Dados e Inteligência Artificial
+
+- Pandas
+- Machine Learning (em aprendizado)
+- Modelos de Linguagem (LLMs)
+- Prompt Engineering
+- LangChain
+- Integração de APIs de IA
+- Power BI
+
+---
+
+## 📂 Projeto em Destaque
+
+### 🧠 Plataforma de Questões para Residência em TI
+
+Aplicação voltada à preparação para provas de
+Residência em Tecnologia da Informação.
+
+**Tecnologias utilizadas:**
+Python | FastAPI | Kivy | Pandas | LLMs
+
+**Principais funcionalidades e objetivos:**
+
+- Geração de questões com apoio de IA
+- Classificação temática de questões
+- Explicações automatizadas
+- Organização de conteúdos para estudo
+- Integração entre aplicação e API REST
+
+🔗 [Acessar repositório](https://github.com/drleonardofreire/Resid-ncia_Quest-es.git)
+
+---
+
+## 🎓 Formação Acadêmica
+
+- 🎓 Doutorado em Biotecnologia — UFC
+- 💻 Bacharelado em Ciência da Computação — Estácio
+- 🚀 Formação em Desenvolvimento Full Stack — Infinity School
+
+---
+
+## 🏆 Conquistas
+
+🥉 3º lugar no Hackathon FBUni (2023)
+
+---
+
+## 📚 Áreas de Interesse
+
+- Inteligência Artificial Generativa
+- Engenharia de Software
+- Desenvolvimento Backend
+- Ciência de Dados
+- Automação Inteligente
+- Aplicações educacionais com IA
+
+---
+
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=drleonardofreire&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=drleonardofreire&layout=compact&theme=tokyonight)
+
 </div>
 
+---
 
- <!--dev.to-->
+## 📫 Vamos nos conectar?
 
+Estou aberto a oportunidades e colaborações
+em projetos de desenvolvimento de software,
+Inteligência Artificial e Ciência de Dados.
 
-<!-- <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YourUser/drleovasconcelos/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YourUser/drleovasconcelos/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/YourUser/drleovasconcelos/output/github-contribution-grid-snake.svg">
-</picture> -->
+📧 Email: lfreire1985@gmail.com
 
-<!-- <h1 align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=obrigado+pela+atenção!;" />
-</h1> -->
+💼 LinkedIn: [Leonardo Freire](https://www.linkedin.com/in/leonardofv)
 
+<div align="center">
 
-<!--
-**drleovasconcelos/drleovasconcelos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Obrigado pela visita! 🚀
 
-Here are some ideas to get you started:
-
-- 🔭 Atualmente estou trabalhando em cargo de Gestão no Centro Universitário Estácio do Ceará, no entanto sigo encantado com os conhecimentos que venho adquirindo na área da tecnologia.
-- 🌱 Desta forma, atualmente estou estudando e me aprofundando em Análise de Dados e fazendo o curso de Full Stack. 
-
-## Hi there 👋
--->
-
-<!--
-**drleonardofreire/drleonardofreire** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
