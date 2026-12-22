@@ -94,7 +94,6 @@ Python | FastAPI | Kivy | Pandas | LLMs
 
 ## 🎓 Formação Acadêmica
 
-- 🎓 Doutorado em Biotecnologia — UFC
 - 💻 Bacharelado em Ciência da Computação — Estácio
 - 🚀 Formação em Desenvolvimento Full Stack — Infinity School
 
@@ -111,9 +110,10 @@ Python | FastAPI | Kivy | Pandas | LLMs
 - Inteligência Artificial Generativa
 - Engenharia de Software
 - Desenvolvimento Backend
+- Desenvolvimento Mobile
 - Ciência de Dados
 - Automação Inteligente
-- Aplicações educacionais com IA
+- Aplicações com IA
 
 ---
 
